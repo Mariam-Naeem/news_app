@@ -1,16 +1,82 @@
-# news_udemy
+# 📰 News App
 
-A new Flutter project.
+A Flutter News application that allows users to discover the latest top headlines and search for news articles through a clean and simple interface.
 
-## Getting Started
+The application integrates with a REST API to fetch news data and uses Cubit for state management.
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+* 📰 Browse top headlines
+* 🔍 Search for news articles
+* 📖 View detailed news articles
+* 🌐 Fetch news data from a REST API
+* ⚡ State management using Cubit
+* 🚀 API communication using Dio
+* 🧭 Navigation between screens
+* 🎨 Custom application styles and reusable UI components
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Technologies & Tools
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+* **Flutter**
+* **Dart**
+* **Cubit / flutter_bloc**
+* **Dio**
+* **REST API**
+* **JSON**
+* **GoRouter / Router Generator**
+
+
+## 🔄 App Flow
+
+```text
+Home Screen
+     │
+     ├── Top Headlines
+     │       │
+     │       └── News Details
+     │
+     └── Search
+             │
+             └── Search Results
+```
+
+## 🚀 Getting Started
+
+## 📱 Main Screens
+
+### 🏠 Home Screen
+
+Displays the latest top headlines retrieved from the API.
+
+### 🔍 Search
+
+Allows users to search for specific news articles.
+
+### 📖 News Details
+
+Displays detailed information about the selected news article.
+
+### 🔎 Search Results
+
+Shows the articles matching the user's search query.
+
+## 🎯 What I Practiced
+
+Through this project, I practiced:
+
+* Building Flutter user interfaces
+* Consuming REST APIs
+* Working with Dio for HTTP requests
+* Managing application state with Cubit
+* Creating and handling data models
+* Implementing application navigation
+* Organizing Flutter project files
+* Building reusable widgets and styles
+
+## 👩‍💻 Developer
+
+**Mariam Naeem**
+
+Flutter Developer
+
+⭐ Feel free to explore the project and give it a star!
